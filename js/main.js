@@ -743,6 +743,14 @@ addToCart.forEach((btn) => {
       })
     }
 
-    console.log(cart)
+    let cartQuantity = 0
+
+    cart.forEach((item) => {
+      cartQuantity += item.quantity
+    });
+
+    let cartQuantityDOM = document.querySelector('.cart-quantity');
+    cartQuantityDOM.innerHTML = cartQuantity;
   });
 });
+
